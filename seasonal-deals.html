@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seasonal Deals 🎀</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="fonts-not-loaded">
+
+    <!-- Header -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🧸</span>
+            <h1>Priscilla's Amazing Squishy Shop</h1>
+        </a>
+        <div class="header-actions">
+            <a href="seasonal-deals.html" class="seasonal-deals-btn">Seasonal Deals</a>
+            <div class="settings-container">
+                <div class="settings-icon-wrapper" id="settingsIcon">
+                    <svg class="settings-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                    </svg>
+                </div>
+                <!-- Settings Dropdown -->
+                <div class="settings-dropdown" id="settingsDropdown">
+                    <div class="settings-header">
+                        <h3>Theme Settings 🎨</h3>
+                        <button class="close-settings" id="closeSettings">×</button>
+                    </div>
+                    <div class="settings-content">
+                        <p>Choose your background theme:</p>
+                        <div class="theme-options">
+                            <button class="theme-btn" data-theme="default">Default Pink</button>
+                            <button class="theme-btn light-blue">Light Blue</button>
+                            <button class="theme-btn light-purple">Light Purple</button>
+                            <button class="theme-btn light-mint">Light Mint Green</button>
+                            <button class="theme-btn cream-yellow">Light Cream Yellow</button>
+                            <button class="theme-btn iridescent">Iridescent</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-container">
+                <div class="cart-icon-wrapper" id="cartIcon">
+                    <svg class="tote-bag-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 01-8 0"/>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <!-- Cart Dropdown -->
+                <div class="cart-dropdown" id="cartDropdown">
+                    <div class="cart-header">
+                        <h3>Your Tote Bag 🛍️</h3>
+                        <button class="close-cart" id="closeCart">×</button>
+                    </div>
+                    <div class="cart-items" id="cartItems">
+                        <p class="empty-cart">Your tote bag is empty! 🛍️</p>
+                    </div>
+                    <div class="cart-footer">
+                        <p class="cart-note">This is a display cart only - items cannot be purchased online.</p>
+                        <button class="clear-cart-btn" id="clearCart">Clear Bag</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="seasonal-deals-content">
+        <h2 class="section-title">Seasonal Deals</h2>
+        <p>Get ready for the PEACHY SPRINGS!!! 🌸 The Peachy Springs is a limited time sale of goods, activities, and deals in our shop during the spring time. The sale and deals of the Peachy Springs contains 10% off every product in our shop! There is also a free sticker and Freebie added to your order for free! But remember! This sale ends when Summer comes, so hurry up and use this time to HAVE FUN!!!!!!! 🤩</p>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Made with 💕 by Priscilla</p>
+        <p class="footer-note">Visit us in-store to purchase your favorites!</p>
+        <p class="footer-note">Remember! This is only a display website, items can't be purchaised online.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.fonts.ready.then(() => {
+            setTimeout(() => {
+                document.body.classList.remove('fonts-not-loaded');
+            }, 150); // Small delay to ensure font swap is visually complete
+        });
+    </script>
+</body>
+</html>
